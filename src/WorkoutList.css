@@ -1,0 +1,118 @@
+/* ===================================
+   DESKTOP / LAPTOP SCROLL STYLE
+=================================== */
+.desktop-workout-list {
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .desktop-workout-list {
+    display: none;
+  }
+}
+
+/* Horizontal scroll nav style */
+.workout-nav {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  background: #fff;
+  border-bottom: 1px solid #e6e6e6;
+  padding: 8px 0;
+}
+
+.workout-nav::-webkit-scrollbar {
+  height: 8px;
+}
+.workout-nav::-webkit-scrollbar-thumb {
+  background: rgba(0,0,0,0.15);
+  border-radius: 8px;
+}
+
+.workout-list {
+  display: flex;
+  gap: 10px;
+  padding: 0 12px;
+  margin: 0;
+  list-style: none;
+  flex-wrap: nowrap;
+  align-items: center;
+}
+
+.workout-li {
+  flex: 0 0 auto;
+}
+
+.workout-btn {
+  padding: 8px 14px;
+  white-space: nowrap;
+  border-radius: 20px;
+  border: none;
+  background: #f2f2f2;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.workout-btn.active {
+  background: #111;
+  color: #fff;
+  font-weight: 600;
+}
+
+/* ===================================
+   MOBILE SIDEBAR LIST VIEW
+=================================== */
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: -260px;
+  width: 250px;
+  height: 100vh;
+  background: #fff;
+  padding: 20px;
+  transition: right 0.35s ease;
+  z-index: 9999;
+  overflow-y: auto;
+  box-shadow: -3px 0 10px rgba(0,0,0,0.5);
+}
+
+.sidebar.open {
+  right: 0;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 25px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+/* Hide sidebar on desktop */
+@media (min-width: 769px) {
+  .sidebar {
+    display: none;
+  }
+}
+
+/* SIDEBAR WORKOUT LIST – REMOVE SCROLL, SHOW LIST TYPE */
+.sidebar .workout-nav {
+  overflow-x: hidden !important;   /* remove horizontal scroll */
+  overflow-y: auto;
+}
+
+.sidebar .workout-list {
+  flex-direction: column !important; /* vertical list */
+  gap: 12px !important;
+}
+
+.sidebar .workout-li {
+  width: 100%;
+}
+
+.sidebar .workout-btn {
+  width: 100%;
+  text-align: left;
+  border-radius: 8px;
+}
