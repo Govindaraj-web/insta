@@ -78,12 +78,40 @@
     export const posts = [
   {
     id: 1, 
-    postUrl: "https://www.instagram.com/reel/DKG3sJvx7m-/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-    
+    postUrl:"https://www.instagram.com/reel/DM20bWXJjOd/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+   
   },
   {
     id: 2,
-    postUrl:"",
+    postUrl:"https://www.instagram.com/reel/DMcjWy5xFZl/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+  {
+    id: 3,
+     postUrl: "https://www.instagram.com/reel/DKG3sJvx7m-/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+  {
+    id: 4,
+    postUrl:"https://www.instagram.com/reel/DNGJ6k4Mhxw/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+  {
+    id: 5,
+    postUrl:"https://www.instagram.com/reel/DQeTY88D45p/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+   {
+    id: 6,
+    postUrl:"https://www.instagram.com/reel/DQPeAcjgkKO/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+   {
+    id: 7,
+    postUrl:"https://www.instagram.com/reel/DRkFPSNiKKw/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+  {
+    id: 8,
+    postUrl:"https://www.instagram.com/reel/DPd4dU7AB-K/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+  {
+    id: 9,
+    postUrl:"https://www.instagram.com/reel/DJ6lFmnydbE/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
   },
   
 ];

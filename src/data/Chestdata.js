@@ -14,11 +14,11 @@
   },
   {
     id:4,
-    postUrl:"",
+    postUrl:"https://www.instagram.com/reel/DRhB8nvk8lk/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
   },
   {
     id:5,
-    postUrl:"",
+    postUrl:"https://www.instagram.com/reel/DPCnCTHiI2n/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
   },
  
  ]

@@ -1,7 +1,7 @@
  export const posts = [
   {
     id: 1,
-    postUrl: "https://www.instagram.com/reel/DFwtU0nztYo/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+    postUrl: "https://www.instagram.com/p/DTBuMgRiLXm/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==",
     
   },
   {
@@ -61,12 +61,12 @@
     postUrl:"https://www.instagram.com/reel/DQc6q2qDrBb/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
   },
     {
-    id:15,
-    postUrl:"",
+    id:16,
+    postUrl:"https://www.instagram.com/reel/DSVFS-BEvQi/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
   },
     {
-    id:15,
-    postUrl:"",
+    id:17,
+    postUrl: "https://www.instagram.com/reel/DFwtU0nztYo/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
   },
 
 

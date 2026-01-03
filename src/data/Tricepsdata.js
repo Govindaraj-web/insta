@@ -10,10 +10,18 @@
   },
   {
     id:3,
-    postUrl:"",
+    postUrl:"https://www.instagram.com/reel/DSVQQiHEcXb/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
   },
   {
     id:4,
+    postUrl:"https://www.instagram.com/reel/DQI7Lmdj5pu/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+  {
+    id:5,
+    postUrl:"https://www.instagram.com/reel/DN58LhCEoJV/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+  {
+    id:6,
     postUrl:"",
   },
   

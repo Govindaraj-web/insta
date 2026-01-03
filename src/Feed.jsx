@@ -1,9 +1,9 @@
 import React, { useState } from 'react';
-import Stories from './Stories';
+import Stories from './Components/Stories';
 import Posts from './Posts';
-import Headermo from './Headermo';
-import Footermo from './Footermo';
-import WorkoutList from './WorkoutList';
+import Headermo from './Components/Headermo';
+import Footermo from './Components/Footermo';
+import WorkoutList from './Components/WorkoutList';
 
 import LegWrokout from "./Workout/LegWrokout";
 import Shoulder from "./Workout/Shoulder";
@@ -13,24 +13,31 @@ import ChestWorkout from "./Workout/ChestWorkout";
 import TricepsWorkout from "./Workout/TricepsWorkout";
 import AbsWorkout from "./Workout/AbsWorkout";
 import ForearmsWorkout from "./Workout/ForearmsWorkout";
+import PopupContentSwitch from "./Popup/PopupContentSwitch";
 
 function Feed() {
   const [selectedWorkout, setSelectedWorkout] = useState("home");
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
+  const [popupOption, setPopupOption] = useState(null);
 
-  const renderWorkoutPage = () => {
-    switch (selectedWorkout) {
-      case "leg": return <LegWrokout />;
-      case "shoulder": return <Shoulder />;
-      case "back": return <BackWorkout />;
-      case "bicep": return <BicepsWorkout />;
-      case "chest": return <ChestWorkout />;
-      case "triceps": return <TricepsWorkout />;
-      case "abs": return <AbsWorkout />;
-      case "forearms": return <ForearmsWorkout />;
-      default: return <Posts />;
-    }
-  };
+ const renderWorkoutPage = () => {
+ if (popupOption) {
+    return <PopupContentSwitch activeOption={popupOption} />;
+  }
+
+  switch (selectedWorkout) {
+    case "leg": return <LegWrokout />;
+    case "shoulder": return <Shoulder />;
+    case "back": return <BackWorkout />;
+    case "bicep": return <BicepsWorkout />;
+    case "chest": return <ChestWorkout />;
+    case "triceps": return <TricepsWorkout />;
+    case "abs": return <AbsWorkout />;
+    case "forearms": return <ForearmsWorkout />;
+    default: return <Posts />;
+  }
+};
+
 
   return (
     <div>
@@ -53,16 +60,23 @@ function Feed() {
         </button>
 
         <WorkoutList
-          activeWorkout={selectedWorkout}
-          onSelect={(w) => {
-            setSelectedWorkout(w);
-            setIsSidebarOpen(false);
-          }}
-        />
+            activeWorkout={selectedWorkout}
+            onSelect={(w) => {
+              setPopupOption(null);   
+              setSelectedWorkout(w);
+              setIsSidebarOpen(false);
+            }}
+          />
+
       </div>
 
       {renderWorkoutPage()}
-      <Footermo />
+
+        <Footermo
+              popupOption={popupOption}
+              onPopupSelect={setPopupOption}
+            />
+
     </div>
   );
 }

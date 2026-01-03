@@ -18,11 +18,15 @@
   },
   {
     id:5,
-    postUrl:"",
+    postUrl:"https://www.instagram.com/reel/DR4aXUrjtwE/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
   },
   {
     id:6,
-    postUrl:"",
+    postUrl:"https://www.instagram.com/reel/DMxXNiuP5rG/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+  },
+   {
+    id:7,
+    postUrl:"https://www.instagram.com/reel/DKHzO6qCRrT/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
   },
   
 
